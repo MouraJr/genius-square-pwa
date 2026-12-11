@@ -1,0 +1,12 @@
+{
+  "name": "genius-square-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Genius Square as an installable, offline-capable PWA",
+  "scripts": {
+    "test": "node --test",
+    "start": "node serve.mjs",
+    "icons": "node tools/generate-icons.mjs"
+  }
+}

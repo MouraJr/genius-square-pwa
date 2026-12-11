@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="The Genius Square puzzle as an installable offline app">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <title>Genius Square</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <h1>Genius Square</h1>
+    <div id="timer" role="timer" aria-label="Elapsed time">00:00</div>
+    <div id="stats" aria-label="Statistics"></div>
+  </header>
+  <main>
+    <div id="board" aria-label="6 by 6 game board"></div>
+    <div id="tray" aria-label="Pieces"></div>
+  </main>
+  <section id="controls" aria-label="Game controls">
+    <button id="btn-new" class="primary">New game</button>
+    <button id="btn-rotate">Rotate (R)</button>
+    <button id="btn-flip">Flip (F)</button>
+    <button id="btn-undo">Undo (U)</button>
+    <button id="btn-hint">Hint</button>
+    <button id="btn-solve">Solve</button>
+  </section>
+  <div id="overlay" hidden>
+    <div id="overlay-card">
+      <h2 id="overlay-title"></h2>
+      <p id="overlay-body"></p>
+      <button id="btn-again" class="primary">New race</button>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
